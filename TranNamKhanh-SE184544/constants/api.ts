@@ -1,0 +1,1 @@
+export const API_URL = 'https://690977612d902d0651b3d086.mockapi.io/api/idols';
